@@ -1,0 +1,8 @@
+cd /home/claude/wpai-platform
+
+# Add GitHub as remote origin
+git remote add origin https://github.com/rabbyitfirm/WPAI.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
